@@ -1,5 +1,8 @@
 # notification-service
 
+> [!IMPORTANT]
+> **Migrated to Rust.** Since 30 November 2026 [Awesome LocalStack](https://github.com/slawekradzyminski/awesome-localstack) runs the Rust port [notification-service-rs](https://github.com/slawekradzyminski/notification-service-rs) (image `slawekradzyminski/notification-service-rs`) instead of this service. This Java repository is no longer developed; 1.1.1 is its last release.
+
 User webhooks and commerce emails for the Awesome Testing shop, moved out of the backend
 (backend 3.21.0 / notification-service 1.0.0, distributed-lab contract section 2). Spring Boot 4.1,
 Java 25, GraalVM native image (`-Xmx64m` in a 160 MiB container), port **4005**, internal only behind
